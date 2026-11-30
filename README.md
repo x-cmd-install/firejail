@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 17 | 3 | 4 | 5 | 37 |
-| last60d | 2026-09-30 | 2 | 33 | 3 | 17 | 7 | 105 |
-| 90d | 2026-08-31 | 2 | 36 | 3 | 18 | 11 | 145 |
-| last180d | 2026-06-02 | 2 | 59 | 3 | 33 | 13 | 297 |
-| 360d | 2025-12-04 | 4 | 147 | 8 | 70 | 38 | 649 |
-| last720d | 2024-12-09 | 6 | 326 | 9 | 149 | 99 | 1066 |
+| 30d | 2026-10-31 | 2 | 16 | 3 | 4 | 5 | 37 |
+| last60d | 2026-10-01 | 2 | 31 | 3 | 17 | 7 | 105 |
+| 90d | 2026-09-01 | 2 | 34 | 3 | 18 | 11 | 145 |
+| last180d | 2026-06-03 | 2 | 59 | 3 | 33 | 13 | 297 |
+| 360d | 2025-12-05 | 4 | 147 | 8 | 69 | 38 | 649 |
+| last720d | 2024-12-10 | 6 | 326 | 9 | 149 | 99 | 1064 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:59:17Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:44:31Z._
