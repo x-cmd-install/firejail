@@ -18,7 +18,7 @@ Total: **57,963** lines of code across **283** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,764 | 5,640 | 4,971 | 137 |
+| C | 32,764 | 5,640 | 4,968 | 137 |
 | CHeader | 14,124 | 723 | 340 | 56 |
 | Autoconf | 5,424 | 192 | 712 | 13 |
 | Bitbake | 2,577 | 263 | 144 | 32 |
@@ -26,11 +26,11 @@ Total: **57,963** lines of code across **283** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.5 / 10**
+Overall score: **6.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
+- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.9.82.2` (2026-11-03)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 7,757 · **Forks**: 676 · **Open issues**: 3,550 · **Contributors**: 347
+- **Stars**: 7,758 · **Forks**: 676 · **Open issues**: 3,552 · **Contributors**: 347
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 2703 · **Open PRs**: 18 · **Closed issues**: 3041 · **Open issues**: 509 · **Commits**: 11299
+- **Releases**: 18 · **Merged PRs**: 2703 · **Open PRs**: 20 · **Closed issues**: 3042 · **Open issues**: 510 · **Commits**: 11303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 16 | 3 | 4 | 5 | 37 |
-| last60d | 2026-10-01 | 2 | 31 | 3 | 17 | 7 | 105 |
-| 90d | 2026-09-01 | 2 | 34 | 3 | 18 | 11 | 145 |
-| last180d | 2026-06-03 | 2 | 59 | 3 | 33 | 13 | 297 |
-| 360d | 2025-12-05 | 4 | 147 | 8 | 69 | 38 | 649 |
-| last720d | 2024-12-10 | 6 | 326 | 9 | 149 | 99 | 1064 |
+| 30d | 2026-11-01 | 2 | 14 | 5 | 5 | 6 | 41 |
+| last60d | 2026-10-02 | 2 | 31 | 5 | 18 | 8 | 109 |
+| 90d | 2026-09-02 | 2 | 34 | 5 | 19 | 12 | 149 |
+| last180d | 2026-06-04 | 2 | 59 | 5 | 34 | 14 | 301 |
+| 360d | 2025-12-06 | 4 | 147 | 10 | 70 | 39 | 653 |
+| last720d | 2024-12-11 | 6 | 326 | 11 | 150 | 100 | 1068 |
 
 ## Release assets
 
@@ -74,6 +74,23 @@ Lowest-scoring checks:
 | [firejail-0.9.82.2.tar.xz.asc](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail-0.9.82.2.tar.xz.asc) | 488 B | `other` |
 | [firejail_0.9.82.2_1_amd64.deb](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail_0.9.82.2_1_amd64.deb) | 528.4 KiB | `runtime/deb/amd64` |
 
+## Distribution status
+
+Reported by **102** distros on [repology.org](https://repology.org/project/firejail). **32** are ✅ on the latest upstream release, **58** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.9.82.2` | ✅ latest |
+| Debian 14 | `0.9.82.2` | ✅ latest |
+| Debian 13 | `0.9.74` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.9.72` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.72` | ⚠️ outdated |
+| Arch | `0.9.82.2` | ✅ latest |
+| Fedora rawhide | `0.9.82.2` | ✅ latest |
+| Nix unstable | `0.9.82.2` | ✅ latest |
+| Void | `0.9.82.2` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.82.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `firejail` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +100,4 @@ Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:44:31Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:30:20Z._
