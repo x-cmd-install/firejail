@@ -14,11 +14,11 @@ x install firejail
 
 ## Code insight
 
-Total: **57,971** lines of code across **283** files in the top 5 languages.
+Total: **57,993** lines of code across **283** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,766 | 5,640 | 4,968 | 137 |
+| C | 32,788 | 5,641 | 4,970 | 137 |
 | CHeader | 14,124 | 723 | 340 | 56 |
 | Autoconf | 5,428 | 192 | 712 | 13 |
 | Bitbake | 2,577 | 263 | 144 | 32 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.9.82.2` (2026-11-03)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-09
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 7,770 · **Forks**: 676 · **Open issues**: 3,554 · **Contributors**: 348
+- **Stars**: 7,771 · **Forks**: 675 · **Open issues**: 3,554 · **Contributors**: 348
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 2708 · **Open PRs**: 20 · **Closed issues**: 3044 · **Open issues**: 510 · **Commits**: 11315
+- **Releases**: 18 · **Merged PRs**: 2710 · **Open PRs**: 19 · **Closed issues**: 3044 · **Open issues**: 510 · **Commits**: 11322
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 16 | 4 | 4 | 4 | 42 |
-| last60d | 2026-10-09 | 2 | 36 | 5 | 18 | 8 | 110 |
-| 90d | 2026-09-09 | 2 | 39 | 5 | 21 | 12 | 145 |
-| last180d | 2026-06-11 | 2 | 63 | 5 | 36 | 14 | 311 |
-| 360d | 2025-12-13 | 4 | 150 | 10 | 72 | 39 | 654 |
-| last720d | 2024-12-18 | 6 | 330 | 11 | 150 | 100 | 1069 |
+| 30d | 2026-11-09 | 0 | 17 | 3 | 4 | 4 | 49 |
+| last60d | 2026-10-10 | 2 | 37 | 4 | 12 | 8 | 117 |
+| 90d | 2026-09-10 | 2 | 41 | 4 | 21 | 12 | 152 |
+| last180d | 2026-06-12 | 2 | 65 | 4 | 36 | 14 | 318 |
+| 360d | 2025-12-14 | 4 | 152 | 9 | 72 | 39 | 661 |
+| last720d | 2024-12-19 | 6 | 331 | 10 | 150 | 100 | 1069 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:54:56Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:36:05Z._
