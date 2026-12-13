@@ -14,14 +14,14 @@ x install firejail
 
 ## Code insight
 
-Total: **57,993** lines of code across **283** files in the top 5 languages.
+Total: **57,999** lines of code across **283** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 32,788 | 5,641 | 4,970 | 137 |
 | CHeader | 14,124 | 723 | 340 | 56 |
-| Autoconf | 5,428 | 192 | 712 | 13 |
-| Bitbake | 2,577 | 263 | 144 | 32 |
+| Autoconf | 5,430 | 192 | 712 | 13 |
+| Bitbake | 2,577 | 262 | 144 | 32 |
 | Sh | 1,638 | 320 | 435 | 45 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.9.82.2` (2026-11-03)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 7,774 · **Forks**: 675 · **Open issues**: 3,555 · **Contributors**: 348
+- **Stars**: 7,777 · **Forks**: 675 · **Open issues**: 3,555 · **Contributors**: 348
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 2711 · **Open PRs**: 20 · **Closed issues**: 3044 · **Open issues**: 511 · **Commits**: 11323
+- **Releases**: 18 · **Merged PRs**: 2712 · **Open PRs**: 20 · **Closed issues**: 3044 · **Open issues**: 511 · **Commits**: 11330
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 15 | 2 | 4 | 5 | 50 |
-| last60d | 2026-10-13 | 2 | 38 | 5 | 12 | 9 | 118 |
-| 90d | 2026-09-13 | 2 | 42 | 5 | 21 | 13 | 153 |
-| last180d | 2026-06-15 | 2 | 65 | 5 | 36 | 15 | 319 |
-| 360d | 2025-12-17 | 4 | 153 | 10 | 72 | 40 | 662 |
-| last720d | 2024-12-22 | 6 | 332 | 11 | 150 | 101 | 1066 |
+| 30d | 2026-11-13 | 0 | 16 | 2 | 4 | 5 | 43 |
+| last60d | 2026-10-14 | 2 | 37 | 5 | 9 | 9 | 113 |
+| 90d | 2026-09-14 | 2 | 43 | 5 | 21 | 13 | 154 |
+| last180d | 2026-06-16 | 2 | 65 | 5 | 36 | 15 | 318 |
+| 360d | 2025-12-18 | 4 | 154 | 10 | 72 | 40 | 643 |
+| last720d | 2024-12-23 | 6 | 333 | 11 | 150 | 101 | 1066 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:14:47Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:45:26Z._
