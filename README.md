@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,782 · **Forks**: 674 · **Open issues**: 3,550 · **Contributors**: 347
+- **Stars**: 7,782 · **Forks**: 674 · **Open issues**: 3,551 · **Contributors**: 347
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 2713 · **Open PRs**: 20 · **Closed issues**: 3040 · **Open issues**: 510 · **Commits**: 11332
+- **Releases**: 18 · **Merged PRs**: 2713 · **Open PRs**: 20 · **Closed issues**: 3041 · **Open issues**: 510 · **Commits**: 11332
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 15 | 2 | 4 | 3 | 45 |
-| last60d | 2026-10-17 | 2 | 34 | 5 | 8 | 8 | 115 |
-| 90d | 2026-09-17 | 2 | 44 | 5 | 22 | 11 | 156 |
-| last180d | 2026-06-19 | 2 | 66 | 5 | 37 | 14 | 320 |
-| 360d | 2025-12-21 | 4 | 154 | 10 | 71 | 38 | 641 |
-| last720d | 2024-12-26 | 6 | 331 | 11 | 151 | 99 | 1062 |
+| 30d | 2026-11-17 | 0 | 15 | 2 | 5 | 3 | 45 |
+| last60d | 2026-10-18 | 2 | 34 | 5 | 9 | 8 | 115 |
+| 90d | 2026-09-18 | 2 | 44 | 5 | 23 | 11 | 156 |
+| last180d | 2026-06-20 | 2 | 66 | 5 | 38 | 14 | 320 |
+| 360d | 2025-12-22 | 4 | 154 | 10 | 72 | 38 | 641 |
+| last720d | 2024-12-27 | 6 | 319 | 11 | 152 | 99 | 1062 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:31:08Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:28:26Z._
