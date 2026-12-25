@@ -1,3 +1,25 @@
+- repo: nix_stable_24_05
+  srcname: firejail
+  visiblename: firejail
+  version: 0.9.72
+  origversion: null
+  status: outdated
+  summary: Namespace-based sandboxing tool for Linux
+  maintainers:
+    - 7c6f434c@mail.ru
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_24_11
+  srcname: firejail
+  visiblename: firejail
+  version: 0.9.74
+  origversion: null
+  status: outdated
+  summary: Namespace-based sandboxing tool for Linux
+  maintainers:
+    - 7c6f434c@mail.ru
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_stable_25_05
   srcname: firejail
   visiblename: firejail
@@ -20,6 +42,20 @@
     - 7c6f434c@mail.ru
   licenses:
     - GPL-2.0-or-later
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: firejail
+  binnames:
+    - firejail
+    - firejail-profiles
+  visiblename: firejail
+  version: 0.9.72
+  origversion: 0.9.72-2
+  status: outdated
+  maintainers:
+    - reiner@reiner-h.de
+  categories:
+    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: firejail
@@ -48,6 +84,65 @@
     - reiner@reiner-h.de
   categories:
     - misc
+- repo: chimera
+  subrepo: user
+  srcname: firejail
+  binname: firejail-zshcomp
+  visiblename: firejail-zshcomp
+  version: 0.9.80
+  origversion: 0.9.80-r0
+  status: outdated
+  summary: SUID sandboxing tool (zsh completions)
+  licenses:
+    - GPL-2.0-only
+- repo: chimera
+  subrepo: user
+  srcname: firejail
+  binname: firejail-man
+  visiblename: firejail-man
+  version: 0.9.80
+  origversion: 0.9.80-r0
+  status: outdated
+  summary: SUID sandboxing tool (manual pages)
+  licenses:
+    - GPL-2.0-only
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: firejail
+  binname: firejail
+  visiblename: firejail
+  version: 0.9.82.2
+  origversion: 0.9.82.2-1
+  status: newest
+  summary: Linux namespaces sandbox program
+  licenses:
+    - GPL-2.0-only
+- repo: mx_21_testing
+  srcname: firejail
+  binnames:
+    - firejail
+    - firejail-profiles
+  visiblename: firejail
+  version: 0.9.80
+  origversion: 0.9.80-1~mx21+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - utils
+- repo: mx_23_testing
+  srcname: firejail
+  binnames:
+    - firejail
+    - firejail-profiles
+  visiblename: firejail
+  version: 0.9.82.2
+  origversion: 0.9.82.2-1~mx23+1
+  status: newest
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - utils
 - repo: alt_p11
   srcname: firejail
   binnames:
@@ -157,28 +252,6 @@
   origversion: 0.9.80-r0
   status: outdated
   summary: SUID sandboxing tool (documentation)
-  licenses:
-    - GPL-2.0-only
-- repo: chimera
-  subrepo: user
-  srcname: firejail
-  binname: firejail-man
-  visiblename: firejail-man
-  version: 0.9.80
-  origversion: 0.9.80-r0
-  status: outdated
-  summary: SUID sandboxing tool (manual pages)
-  licenses:
-    - GPL-2.0-only
-- repo: chimera
-  subrepo: user
-  srcname: firejail
-  binname: firejail-zshcomp
-  visiblename: firejail-zshcomp
-  version: 0.9.80
-  origversion: 0.9.80-r0
-  status: outdated
-  summary: SUID sandboxing tool (zsh completions)
   licenses:
     - GPL-2.0-only
 - repo: chromebrew
@@ -360,22 +433,6 @@
   categories:
     - Unspecified
 - repo: fedora_40
-  subrepo: updates
-  srcname: firejail
-  binnames:
-    - firejail
-    - firejail-debuginfo
-    - firejail-debugsource
-  visiblename: firejail
-  version: 0.9.74
-  origversion: 0.9.74-1.fc40
-  status: outdated
-  summary: Linux namespaces sandbox program
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: firejail
   binnames:
@@ -391,15 +448,17 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_41
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: firejail
   binnames:
     - firejail
+    - firejail-debuginfo
+    - firejail-debugsource
   visiblename: firejail
-  version: 0.9.72
-  origversion: 0.9.72-6.fc41
-  status: legacy
+  version: 0.9.74
+  origversion: 0.9.74-1.fc40
+  status: outdated
   summary: Linux namespaces sandbox program
   licenses:
     - GPL-2.0-or-later
@@ -419,15 +478,15 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: updates
+- repo: fedora_41
+  subrepo: release
   srcname: firejail
   binnames:
     - firejail
   visiblename: firejail
-  version: 0.9.80
-  origversion: 0.9.80-1.fc42
-  status: outdated
+  version: 0.9.72
+  origversion: 0.9.72-6.fc41
+  status: legacy
   summary: Linux namespaces sandbox program
   licenses:
     - GPL-2.0-or-later
@@ -447,15 +506,15 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_43
-  subrepo: release
+- repo: fedora_42
+  subrepo: updates
   srcname: firejail
   binnames:
     - firejail
   visiblename: firejail
-  version: 0.9.76
-  origversion: 0.9.76-1.fc43
-  status: legacy
+  version: 0.9.80
+  origversion: 0.9.80-1.fc42
+  status: outdated
   summary: Linux namespaces sandbox program
   licenses:
     - GPL-2.0-or-later
@@ -475,15 +534,15 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: updates
+- repo: fedora_43
+  subrepo: release
   srcname: firejail
   binnames:
     - firejail
   visiblename: firejail
-  version: 0.9.82.2
-  origversion: 0.9.82.2-1.fc44
-  status: newest
+  version: 0.9.76
+  origversion: 0.9.76-1.fc43
+  status: legacy
   summary: Linux namespaces sandbox program
   licenses:
     - GPL-2.0-or-later
@@ -498,6 +557,20 @@
   version: 0.9.80
   origversion: 0.9.80-1.fc44
   status: legacy
+  summary: Linux namespaces sandbox program
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: firejail
+  binnames:
+    - firejail
+  visiblename: firejail
+  version: 0.9.82.2
+  origversion: 0.9.82.2-1.fc44
+  status: newest
   summary: Linux namespaces sandbox program
   licenses:
     - GPL-2.0-or-later
@@ -559,6 +632,19 @@
     - GPL-2
   categories:
     - sys-apps
+- repo: mx_25_testing
+  srcname: firejail
+  binnames:
+    - firejail
+    - firejail-profiles
+  visiblename: firejail
+  version: 0.9.82.2
+  origversion: 0.9.82.2-1~mx25+1
+  status: newest
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - utils
 - repo: gentoo
   srcname: sys-apps/firejail
   visiblename: sys-apps/firejail
@@ -715,84 +801,23 @@
   summary: Linux namespaces sandbox program
   licenses:
     - GPL-2.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: firejail
-  binname: firejail
-  visiblename: firejail
-  version: 0.9.82.2
-  origversion: 0.9.82.2-1
-  status: newest
-  summary: Linux namespaces sandbox program
-  licenses:
-    - GPL-2.0-only
-- repo: mx_21_testing
-  srcname: firejail
-  binnames:
-    - firejail
-    - firejail-profiles
-  visiblename: firejail
-  version: 0.9.80
-  origversion: 0.9.80-1~mx21+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - utils
-- repo: mx_23_testing
-  srcname: firejail
-  binnames:
-    - firejail
-    - firejail-profiles
-  visiblename: firejail
-  version: 0.9.82.2
-  origversion: 0.9.82.2-1~mx23+1
-  status: newest
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - utils
-- repo: mx_25_testing
-  srcname: firejail
-  binnames:
-    - firejail
-    - firejail-profiles
-  visiblename: firejail
-  version: 0.9.82.2
-  origversion: 0.9.82.2-1~mx25+1
-  status: newest
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - utils
-- repo: nix_stable_24_05
-  srcname: firejail
-  visiblename: firejail
-  version: 0.9.72
-  origversion: null
-  status: outdated
-  summary: Namespace-based sandboxing tool for Linux
-  maintainers:
-    - 7c6f434c@mail.ru
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_11
-  srcname: firejail
-  visiblename: firejail
-  version: 0.9.74
-  origversion: null
-  status: outdated
-  summary: Namespace-based sandboxing tool for Linux
-  maintainers:
-    - 7c6f434c@mail.ru
-  licenses:
-    - GPL-2.0-or-later
 - repo: nix_stable_26_05
   srcname: firejail
   visiblename: firejail
   version: 0.9.80
   origversion: null
   status: outdated
+  summary: Namespace-based sandboxing tool for Linux
+  maintainers:
+    - 7c6f434c@mail.ru
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: firejail
+  visiblename: firejail
+  version: 0.9.82.2
+  origversion: null
+  status: newest
   summary: Namespace-based sandboxing tool for Linux
   maintainers:
     - 7c6f434c@mail.ru
@@ -901,17 +926,6 @@
     - GPL-2.0-only
   categories:
     - Productivity/Security
-- repo: parabola
-  subrepo: extra
-  srcname: firejail
-  binname: firejail
-  visiblename: firejail
-  version: 0.9.82.2
-  origversion: 0.9.82.2-1
-  status: newest
-  summary: Linux namespaces sandbox program
-  licenses:
-    - GPL-2.0-only
 - repo: pardus_21
   subrepo: updates/main
   srcname: firejail
@@ -941,7 +955,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: firejail
   binnames:
     - firejail
@@ -955,7 +969,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: firejail
   binnames:
     - firejail
@@ -1011,20 +1025,6 @@
     - reiner@reiner-h.de
   categories:
     - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: firejail
-  binnames:
-    - firejail
-    - firejail-profiles
-  visiblename: firejail
-  version: 0.9.72
-  origversion: 0.9.72-2
-  status: outdated
-  maintainers:
-    - reiner@reiner-h.de
-  categories:
-    - misc
 - repo: rosa_2019_1
   subrepo: contrib/release
   srcname: firejail
@@ -1071,6 +1071,34 @@
     - willysr@slackbuilds.org
   categories:
     - system
+- repo: slitaz_i486
+  srcname: firejail
+  binname: firejail
+  visiblename: firejail
+  version: 0.9.72
+  origversion: null
+  status: outdated
+  summary: A SUID sandbox program.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL2
+  categories:
+    - security
+- repo: slitaz_x86_64
+  srcname: firejail
+  binname: firejail
+  visiblename: firejail
+  version: 0.9.72
+  origversion: null
+  status: outdated
+  summary: A SUID sandbox program.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL2
+  categories:
+    - security
 - repo: solus
   srcname: firejail
   binname: firejail
@@ -1222,13 +1250,25 @@
     - firejail
     - firejail-profiles
   visiblename: firejail
-  version: 0.9.80
-  origversion: 0.9.80-2
-  status: outdated
+  version: 0.9.82.2
+  origversion: 0.9.82.2-1
+  status: newest
   maintainers:
     - reiner@reiner-h.de
   categories:
     - universe/misc
+- repo: vaur
+  srcname: firejail-git
+  binname: firejail-git
+  visiblename: firejail-git
+  version: 0.9.72.r721.g37e40e020
+  origversion: 0.9.72.r721.g37e40e020-1
+  status: rolling
+  summary: Linux namespaces sandbox program (GIT version)
+  maintainers:
+    - algebro@aur
+  licenses:
+    - GPL2
 - repo: void_x86_64
   subrepo: x86_64
   srcname: firejail
@@ -1252,15 +1292,20 @@
   summary: Linux namespaces sandbox program
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q78340043
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: firejail
+  binnames:
+    - firejail
   visiblename: firejail
-  version: 0.9.82.2
-  origversion: null
-  status: newest
-  summary: Sandbox
-  licenses:
-    - GNU General Public License, version 2.0
+  version: 0.9.38
+  origversion: 0.9.38-1
+  status: legacy
+  maintainers:
+    - reiner@reiner-h.de
+  categories:
+    - universe/misc
+  vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: firejail
@@ -1270,6 +1315,21 @@
   visiblename: firejail
   version: 0.9.52
   origversion: 0.9.52-2
+  status: outdated
+  maintainers:
+    - reiner@reiner-h.de
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: firejail
+  binnames:
+    - firejail
+    - firejail-profiles
+  visiblename: firejail
+  version: 0.9.62
+  origversion: 0.9.62-3
   status: outdated
   maintainers:
     - reiner@reiner-h.de
@@ -1286,34 +1346,6 @@
   licenses:
     - GNU General Public License v2.0
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial-updates/universe
-  srcname: firejail
-  binnames:
-    - firejail
-  visiblename: firejail
-  version: 0.9.38.10
-  origversion: 0.9.38.10-0ubuntu0.16.04.1
-  status: outdated
-  maintainers:
-    - reiner@reiner-h.de
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: firejail
-  binnames:
-    - firejail
-  visiblename: firejail
-  version: 0.9.38
-  origversion: 0.9.38-1
-  status: legacy
-  maintainers:
-    - reiner@reiner-h.de
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: ubuntu_20_04
   subrepo: focal-updates/universe
   srcname: firejail
@@ -1329,15 +1361,14 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/universe
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/universe
   srcname: firejail
   binnames:
     - firejail
-    - firejail-profiles
   visiblename: firejail
-  version: 0.9.62
-  origversion: 0.9.62-3
+  version: 0.9.38.10
+  origversion: 0.9.38.10-0ubuntu0.16.04.1
   status: outdated
   maintainers:
     - reiner@reiner-h.de
