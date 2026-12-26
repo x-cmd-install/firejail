@@ -14,11 +14,11 @@ x install firejail
 
 ## Code insight
 
-Total: **58,009** lines of code across **283** files in the top 5 languages.
+Total: **58,013** lines of code across **283** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,788 | 5,641 | 4,970 | 137 |
+| C | 32,792 | 5,641 | 4,970 | 137 |
 | CHeader | 14,124 | 723 | 340 | 56 |
 | Autoconf | 5,430 | 192 | 712 | 13 |
 | Bitbake | 2,587 | 262 | 144 | 32 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.9.82.2` (2026-11-03)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 7,797 · **Forks**: 676 · **Open issues**: 3,551 · **Contributors**: 349
+- **Stars**: 7,801 · **Forks**: 675 · **Open issues**: 3,551 · **Contributors**: 349
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 2718 · **Open PRs**: 24 · **Closed issues**: 3042 · **Open issues**: 509 · **Commits**: 11339
+- **Releases**: 18 · **Merged PRs**: 2719 · **Open PRs**: 23 · **Closed issues**: 3043 · **Open issues**: 508 · **Commits**: 11343
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 16 | 7 | 6 | 1 | 44 |
-| last60d | 2026-10-26 | 2 | 34 | 10 | 10 | 6 | 112 |
-| 90d | 2026-09-26 | 2 | 48 | 10 | 23 | 7 | 163 |
-| last180d | 2026-06-28 | 2 | 71 | 10 | 39 | 12 | 319 |
-| 360d | 2025-12-30 | 4 | 155 | 13 | 68 | 37 | 621 |
-| last720d | 2025-01-04 | 6 | 320 | 15 | 153 | 97 | 1057 |
+| 30d | 2026-11-26 | 0 | 17 | 6 | 6 | 1 | 48 |
+| last60d | 2026-10-27 | 2 | 34 | 9 | 10 | 6 | 116 |
+| 90d | 2026-09-27 | 2 | 49 | 9 | 23 | 7 | 167 |
+| last180d | 2026-06-29 | 2 | 72 | 9 | 39 | 12 | 323 |
+| 360d | 2025-12-31 | 4 | 155 | 12 | 68 | 37 | 625 |
+| last720d | 2025-01-05 | 6 | 321 | 14 | 154 | 96 | 1056 |
 
 ## Release assets
 
@@ -74,23 +74,6 @@ Lowest-scoring checks:
 | [firejail-0.9.82.2.tar.xz.asc](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail-0.9.82.2.tar.xz.asc) | 488 B | `other` |
 | [firejail_0.9.82.2_1_amd64.deb](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail_0.9.82.2_1_amd64.deb) | 528.4 KiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **104** distros on [repology.org](https://repology.org/project/firejail). **32** are ✅ on the latest upstream release, **59** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.9.82.2` | ✅ latest |
-| Debian 14 | `0.9.82.2` | ✅ latest |
-| Debian 13 | `0.9.74` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.9.72` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.72` | ⚠️ outdated |
-| Arch | `0.9.82.2` | ✅ latest |
-| Fedora rawhide | `0.9.82.2` | ✅ latest |
-| Nix unstable | `0.9.82.2` | ✅ latest |
-| Void | `0.9.82.2` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.82.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `firejail` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +83,4 @@ Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:46:34Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:28:33Z._
