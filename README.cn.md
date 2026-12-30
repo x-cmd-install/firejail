@@ -14,11 +14,11 @@ x install firejail
 
 ## 代码洞察
 
-合计: **58,070** 行代码（覆盖前 5 种语言、共 **283** 个文件）。
+合计: **58,111** 行代码（覆盖前 5 种语言、共 **283** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 32,848 | 5,650 | 4,977 | 137 |
+| C | 32,889 | 5,656 | 4,981 | 137 |
 | CHeader | 14,125 | 723 | 340 | 56 |
 | Autoconf | 5,430 | 192 | 712 | 13 |
 | Bitbake | 2,587 | 262 | 144 | 32 |
@@ -43,27 +43,27 @@ x install firejail
 ## 发布
 
 - **最新版本**: `0.9.82.2` (2026-11-03)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 7,804 · **Fork**: 675 · **开放 issue**: 3,552 · **贡献者**: 349
+- **Star**: 7,807 · **Fork**: 676 · **开放 issue**: 3,553 · **贡献者**: 350
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 2721 · **开放 PR**: 21 · **已关闭 issue**: 3043 · **开放 issue**: 509 · **提交数**: 11348
+- **发布数**: 18 · **已合并 PR**: 2722 · **开放 PR**: 21 · **已关闭 issue**: 3044 · **开放 issue**: 509 · **提交数**: 11352
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 17 | 5 | 5 | 2 | 38 |
-| last60d | 2026-10-30 | 2 | 35 | 7 | 10 | 6 | 88 |
-| 90d | 2026-09-30 | 2 | 51 | 7 | 23 | 8 | 161 |
-| last180d | 2026-07-02 | 2 | 72 | 7 | 39 | 13 | 316 |
-| 360d | 2026-01-03 | 4 | 152 | 9 | 67 | 38 | 607 |
-| last720d | 2025-01-08 | 6 | 323 | 12 | 154 | 96 | 1059 |
+| 30d | 2026-11-30 | 0 | 18 | 5 | 5 | 2 | 42 |
+| last60d | 2026-10-31 | 2 | 35 | 7 | 10 | 7 | 92 |
+| 90d | 2026-10-01 | 2 | 50 | 7 | 23 | 9 | 165 |
+| last180d | 2026-07-03 | 2 | 72 | 7 | 39 | 14 | 320 |
+| 360d | 2026-01-04 | 4 | 153 | 9 | 67 | 39 | 611 |
+| last720d | 2025-01-09 | 6 | 323 | 12 | 155 | 96 | 1063 |
 
 ## Release 资产
 
@@ -74,6 +74,23 @@ x install firejail
 | [firejail-0.9.82.2.tar.xz.asc](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail-0.9.82.2.tar.xz.asc) | 488 B | `other` |
 | [firejail_0.9.82.2_1_amd64.deb](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail_0.9.82.2_1_amd64.deb) | 528.4 KiB | `runtime/deb/amd64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/firejail) 上共有 **104** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**58** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.9.82.2` | ✅ latest |
+| Debian 14 | `0.9.82.2` | ✅ latest |
+| Debian 13 | `0.9.74` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.9.72` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.72` | ⚠️ outdated |
+| Arch | `0.9.82.2` | ✅ latest |
+| Fedora rawhide | `0.9.82.2` | ✅ latest |
+| Nix unstable | `0.9.82.2` | ✅ latest |
+| Void | `0.9.82.2` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.82.2` | ✅ latest |
+
 ## 改进这些数据
 
 firejail 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `firejail` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -83,4 +100,4 @@ firejail 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:01:22Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:05:21Z._
