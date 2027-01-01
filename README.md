@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,810 · **Forks**: 677 · **Open issues**: 3,555 · **Contributors**: 351
+- **Stars**: 7,813 · **Forks**: 678 · **Open issues**: 3,556 · **Contributors**: 351
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 2725 · **Open PRs**: 19 · **Closed issues**: 3045 · **Open issues**: 510 · **Commits**: 11355
+- **Releases**: 18 · **Merged PRs**: 2725 · **Open PRs**: 22 · **Closed issues**: 3045 · **Open issues**: 511 · **Commits**: 11355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 19 | 3 | 4 | 3 | 45 |
-| last60d | 2026-11-01 | 2 | 36 | 5 | 11 | 8 | 95 |
-| 90d | 2026-10-02 | 2 | 53 | 5 | 24 | 10 | 168 |
-| last180d | 2026-07-04 | 2 | 75 | 5 | 40 | 15 | 323 |
-| 360d | 2026-01-05 | 4 | 156 | 7 | 68 | 39 | 614 |
-| last720d | 2025-01-10 | 6 | 326 | 10 | 156 | 97 | 1066 |
+| 30d | 2026-12-02 | 0 | 19 | 6 | 3 | 4 | 45 |
+| last60d | 2026-11-02 | 2 | 35 | 8 | 10 | 9 | 95 |
+| 90d | 2026-10-03 | 2 | 53 | 8 | 23 | 11 | 168 |
+| last180d | 2026-07-05 | 2 | 75 | 8 | 40 | 16 | 323 |
+| 360d | 2026-01-06 | 4 | 156 | 10 | 68 | 39 | 614 |
+| last720d | 2025-01-11 | 6 | 326 | 13 | 156 | 98 | 1066 |
 
 ## Release assets
 
@@ -74,23 +74,6 @@ Lowest-scoring checks:
 | [firejail-0.9.82.2.tar.xz.asc](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail-0.9.82.2.tar.xz.asc) | 488 B | `other` |
 | [firejail_0.9.82.2_1_amd64.deb](https://github.com/netblue30/firejail/releases/download/0.9.82.2/firejail_0.9.82.2_1_amd64.deb) | 528.4 KiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **104** distros on [repology.org](https://repology.org/project/firejail). **33** are ✅ on the latest upstream release, **58** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.9.82.2` | ✅ latest |
-| Debian 14 | `0.9.82.2` | ✅ latest |
-| Debian 13 | `0.9.74` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.9.72` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.72` | ⚠️ outdated |
-| Arch | `0.9.82.2` | ✅ latest |
-| Fedora rawhide | `0.9.82.2` | ✅ latest |
-| Nix unstable | `0.9.82.2` | ✅ latest |
-| Void | `0.9.82.2` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.82.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `firejail` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +83,4 @@ Install metadata for firejail lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:06:43Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:30:20Z._
